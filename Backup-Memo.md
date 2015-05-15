@@ -2,7 +2,8 @@
 ====
 
 未 review 者
-- Sprites
+- Sprites 部分
+- MZSpriteButton
 
 考慮增強者
 - MZ.ActionTime 支援 frame-base / time-based
