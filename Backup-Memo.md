@@ -1,6 +1,9 @@
 記錄優先權較低的工作或想法
 ====
 
+關於 Inspector 的部分, 需要重新思考:
+
+
 未 review 者
 - Sprites 部分
 - MZSpriteButton
