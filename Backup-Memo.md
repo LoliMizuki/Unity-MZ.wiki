@@ -4,6 +4,7 @@
 未 review 者
 - Sprites 部分
 - MZSpriteButton
+- Dictionaries 下的值拷貝的 `rename` 和`需求檢視`
 
 考慮增強者
 - MZ.ActionTime 支援 frame-base / time-based
