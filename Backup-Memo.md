@@ -13,6 +13,10 @@
 考慮增強者
 - MZ.ActionTime 支援 frame-base / time-based
 
+未實作的測試
+- Inspector 相關
+- ProjectTemplate
+
 考慮加入者
 - action 有使用 lerp 者, 引入 p 算
 - 貝茲(Bezier)計算加入 ... 
